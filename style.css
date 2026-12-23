@@ -53,7 +53,7 @@ section{padding-top:clamp(72px,12vw,160px)}
 .row:last-child{border-bottom:1px solid var(--char)}
 .row h3{font-size:clamp(30px,5vw,56px)}
 .row .n{font-size:14px;color:var(--mute)}
-.philo{background:var(--char);color:var(--ivory);margin-top:clamp(72px,12vw,160px);padding:clamp(56px,9vw,120px) 0;display:grid;gap:40px}
+.philo{background:var(--char);color:var(--ivory);margin-top:clamp(72px,12vw,160px);padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(56px,9vw,120px);display:grid;gap:40px}
 .philo .ph{aspect-ratio:4/5}
 .philo h2{font-size:clamp(44px,7vw,96px)}
 .philo p{max-width:480px;margin-top:24px;color:var(--concrete)}
