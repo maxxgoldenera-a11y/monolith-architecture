@@ -26,7 +26,8 @@ details summary::-webkit-details-marker{display:none}
 .t2 .ph-in{background:repeating-linear-gradient(100deg,rgba(0,0,0,.03) 0 2px,transparent 2px 6px),linear-gradient(200deg,#bdbcb5,#8f8e87)}
 .t3 .ph-in{background:repeating-linear-gradient(100deg,rgba(0,0,0,.03) 0 2px,transparent 2px 8px),linear-gradient(120deg,#cbc9c0,#a2a097)}
 .dark-ph .ph-in{background:linear-gradient(160deg,#3a3b37,#1c1d1b)}
-.ph-cap{position:absolute;left:14px;bottom:10px;font-size:12px;color:rgba(36,37,34,.65);z-index:1}
+.ph-cap{position:absolute;left:14px;bottom:10px;font-size:12px;color:rgba(36,37,34,.65)}
+.ph-img{position:absolute;inset:-8% 0;background:center/cover no-repeat}
 .dark-ph .ph-cap{color:rgba(244,242,237,.55)}
 .hero{height:calc(100svh - 64px);min-height:520px;display:flex;flex-direction:column;justify-content:flex-end}
 .hero .ph{position:absolute;inset:0}
